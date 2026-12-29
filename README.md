@@ -118,6 +118,6 @@ If a list of features feels long, keep only what the first task needs. The rest 
 
 ---
 
-Designed by [Mobile App Dev Studio](https://mobileappdevstudio.com/). You're welcome to learn from these designs, but please ask before copying them.
+Designed by Mobile App Dev Studio. If you have an app in mind, see our [mobile app development](https://mobileappdevstudio.com/mobile-app-development/) page. You're welcome to learn from these designs, but please ask before copying them.
 
 See also: [Website design samples](https://github.com/mobileappdevstudio/website-design-samples)
